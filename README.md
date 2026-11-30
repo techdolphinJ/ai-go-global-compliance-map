@@ -23,7 +23,7 @@ This is a coverage design, not a list of partly completed countries.
 - **Depth tier — 8 markets:** **European Union, South Korea, Singapore, Indonesia, Japan, United States, Brazil, and United Arab Emirates.** [The depth-tier map](data/official-compliance-map.md) covers all five dimensions with official primary-source cards: data compliance, tax, legal entity / contracts / IP, AI regulatory status, and payments / funds — legal layer.
 - **Breadth tier — 10 markets:** **United Kingdom, India, Viet Nam, Thailand, Malaysia, Mexico, Saudi Arabia, Nigeria, Australia, and Canada.** [The breadth-tier map](data/breadth-tier.md) deliberately anchors only data compliance and AI regulatory status with official sources. Tax, legal entity / contracts / IP, and payments / funds are visibly marked **Not covered in breadth tier — see depth-tier methodology** rather than guessed.
 
-Every populated card has an official source URL, a source/version year, and the same verification date: **2026-07-31**.
+The latest source review took place on **2026-11-30 (Asia/Taipei)**. Each card records its source URL, source or version year, and its own **Last verified** date. Dates reflect the source checks for that card.
 
 ## Query it
 
@@ -52,14 +52,14 @@ Remove `--yes` if you prefer `npx` to ask before downloading the `skills` packag
 ## Deliberate handling of complex markets
 
 - **United States:** the map separates the federal layer from clearly labelled **representative state examples, not exhaustive**. It never converts a California or Washington rule into a nationwide rule.
-- **Brazil:** the tax card is explicitly a **tax-reform transition** card. LC 214/2025 is not presented as a fully settled, universally applicable end-state; implementation dates must be checked.
+- **Brazil:** check the applicable implementation dates under the **tax-reform transition**. The Chamber of Deputies records PL 2338/2023 as awaiting its special committee rapporteur’s opinion as of 2026-11-30. [Brazil depth-tier card](data/official-compliance-map.md#brazil--tax-reform-transition)
 - **United Arab Emirates:** the AI card is deliberately labelled **Secondary source only — official original pending verification**. A federal AI-specific legal source for an AI-service entry or registration requirement was not located, and the UAE AI Strategy is not substituted for a legal conclusion.
 
 ## Example: the European Union, fully decomposed
 
 | Gate | Practical regulatory question | Official anchor |
 | --- | --- | --- |
-| AI regulatory status | AI Act obligations depend on the system role and risk category; application is phased rather than a single AI-service licence. | [Regulation (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) (2024) |
+| AI regulatory status | General application, Article 50 transparency and enforcement of applicable rules began on 2026-08-02. Under the Digital Omnibus, high-risk requirements apply from 2027-12-02 for Annex III use cases and 2028-08-02 for systems classified under Article 6(1) and Annex I. | [AI Act, consolidated 27 July 2026](https://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1) · [Service Desk timeline](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act) |
 | Data compliance | GDPR applies to relevant processing; international transfers require a valid Chapter V mechanism. | [Regulation (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj) (2016) |
 | Tax | EU VAT rules and the One Stop Shop provide the primary entry point for cross-border B2C digital services. | [European Commission VAT OSS](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop_en) (2021) |
 | Payments and funds | Payment services are regulated; the provider model must be assessed against the EU payment-services framework and relevant Member State implementation. | [Directive (EU) 2015/2366](https://eur-lex.europa.eu/eli/dir/2015/2366/oj) (2015) |
